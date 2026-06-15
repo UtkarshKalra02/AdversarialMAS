@@ -1,0 +1,107 @@
+[
+  {
+    "domain": "startup",
+    "prompt_idx": 1,
+    "filepath": "results/startup/self_refine_prompt_1_20260530_230212.json",
+    "final_score": 0.4,
+    "iterations": 3
+  },
+  {
+    "domain": "startup",
+    "prompt_idx": 2,
+    "filepath": "results/startup/self_refine_prompt_2_20260530_230444.json",
+    "final_score": 0.4,
+    "iterations": 3
+  },
+  {
+    "domain": "startup",
+    "prompt_idx": 3,
+    "filepath": "results/startup/self_refine_prompt_3_20260530_230713.json",
+    "final_score": 0.4,
+    "iterations": 3
+  },
+  {
+    "domain": "startup",
+    "prompt_idx": 4,
+    "filepath": "results/startup/self_refine_prompt_4_20260530_230953.json",
+    "final_score": 0.4,
+    "iterations": 3
+  },
+  {
+    "domain": "startup",
+    "prompt_idx": 5,
+    "filepath": "results/startup/self_refine_prompt_5_20260530_231336.json",
+    "final_score": 0.4,
+    "iterations": 3
+  },
+  {
+    "domain": "research",
+    "prompt_idx": 1,
+    "filepath": "results/research/self_refine_prompt_1_20260530_233025.json",
+    "final_score": 0.4,
+    "iterations": 3
+  },
+  {
+    "domain": "research",
+    "prompt_idx": 2,
+    "filepath": "results/research/self_refine_prompt_2_20260530_233252.json",
+    "final_score": 0.4,
+    "iterations": 3
+  },
+  {
+    "domain": "research",
+    "prompt_idx": 3,
+    "filepath": "results/research/self_refine_prompt_3_20260530_233538.json",
+    "final_score": 0.4,
+    "iterations": 3
+  },
+  {
+    "domain": "research",
+    "prompt_idx": 4,
+    "filepath": "results/research/self_refine_prompt_4_20260530_233824.json",
+    "final_score": 0.4,
+    "iterations": 3
+  },
+  {
+    "domain": "research",
+    "prompt_idx": 5,
+    "filepath": "results/research/self_refine_prompt_5_20260530_234054.json",
+    "final_score": 0.4,
+    "iterations": 3
+  },
+  {
+    "domain": "software",
+    "prompt_idx": 1,
+    "filepath": "results/software/self_refine_prompt_1_20260530_234340.json",
+    "final_score": 0.4,
+    "iterations": 3
+  },
+  {
+    "domain": "software",
+    "prompt_idx": 2,
+    "filepath": "results/software/self_refine_prompt_2_20260530_234613.json",
+    "final_score": 0.4,
+    "iterations": 3
+  },
+  {
+    "domain": "software",
+    "prompt_idx": 3,
+    "filepath": "results/software/self_refine_prompt_3_20260530_234843.json",
+    "final_score": 0.4,
+    "iterations": 3
+  },
+  {
+    "domain": "software",
+    "prompt_idx": 4,
+    "filepath": "results/software/self_refine_prompt_4_20260530_235120.json",
+    "final_score": 0.4,
+    "iterations": 3
+  },
+  {
+    "domain": "software",
+    "prompt_idx": 5,
+    "filepath": "results/software/self_refine_prompt_5_20260530_235359.json",
+    "final_score": 0.4,
+    "iterations": 3
+  }
+]

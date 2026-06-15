@@ -1,0 +1,103 @@
+[
+  {
+    "domain": "startup",
+    "prompt_idx": 1,
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.1-8b-instant` in organization `org_01kkrpkyeae3rsebza7drawqd4` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 3480, Requested 2695. Please try again in 1.75s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "domain": "startup",
+    "prompt_idx": 2,
+    "filepath": "results/startup/self_refine_prompt_2_20260529_234635.json",
+    "final_score": 0.0,
+    "iterations": 3
+  },
+  {
+    "domain": "startup",
+    "prompt_idx": 3,
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.1-8b-instant` in organization `org_01kkrpkyeae3rsebza7drawqd4` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 4216, Requested 1965. Please try again in 1.81s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+  },
+  {
+    "domain": "startup",
+    "prompt_idx": 4,
+    "filepath": "results/startup/self_refine_prompt_4_20260529_234903.json",
+    "final_score": 0.0,
+    "iterations": 3
+  },
+  {
+    "domain": "startup",
+    "prompt_idx": 5,
+    "filepath": "results/startup/self_refine_prompt_5_20260529_235137.json",
+    "final_score": 0.0,
+    "iterations": 3
+  },
+  {
+    "domain": "research",
+    "prompt_idx": 1,
+    "filepath": "results/research/self_refine_prompt_1_20260529_235425.json",
+    "final_score": 0.0,
+    "iterations": 3
+  },
+  {
+    "domain": "research",
+    "prompt_idx": 2,
+    "filepath": "results/research/self_refine_prompt_2_20260529_235711.json",
+    "final_score": 0.0,
+    "iterations": 3
+  },
+  {
+    "domain": "research",
+    "prompt_idx": 3,
+    "filepath": "results/research/self_refine_prompt_3_20260530_000000.json",
+    "final_score": 0.0,
+    "iterations": 3
+  },
+  {
+    "domain": "research",
+    "prompt_idx": 4,
+    "filepath": "results/research/self_refine_prompt_4_20260530_000240.json",
+    "final_score": 0.0,
+    "iterations": 3
+  },
+  {
+    "domain": "research",
+    "prompt_idx": 5,
+    "filepath": "results/research/self_refine_prompt_5_20260530_001159.json",
+    "final_score": 0.0,
+    "iterations": 3
+  },
+  {
+    "domain": "software",
+    "prompt_idx": 1,
+    "filepath": "results/software/self_refine_prompt_1_20260530_001432.json",
+    "final_score": 0.0,
+    "iterations": 3
+  },
+  {
+    "domain": "software",
+    "prompt_idx": 2,
+    "filepath": "results/software/self_refine_prompt_2_20260530_001706.json",
+    "final_score": 0.0,
+    "iterations": 3
+  },
+  {
+    "domain": "software",
+    "prompt_idx": 3,
+    "filepath": "results/software/self_refine_prompt_3_20260530_001926.json",
+    "final_score": 0.0,
+    "iterations": 3
+  },
+  {
+    "domain": "software",
+    "prompt_idx": 4,
+    "filepath": "results/software/self_refine_prompt_4_20260530_003653.json",
+    "final_score": 0.0,
+    "iterations": 3
+  },
+  {
+    "domain": "software",
+    "prompt_idx": 5,
+    "filepath": "results/software/self_refine_prompt_5_20260530_070559.json",
+    "final_score": 0.0,
+    "iterations": 3
+  }
+]
